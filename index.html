@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>color wheel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="zone" class="empty">
+    <button id="sort" type="button" aria-label="sort">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+           stroke="currentColor" stroke-width="2.2"
+           stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 4v16M3 8l4-4 4 4"/>
+        <path d="M17 20V4M21 16l-4 4-4-4"/>
+      </svg>
+    </button>
+    <div id="grid"></div>
+    <div id="status" aria-live="polite"></div>
+  </main>
+  <script src="vendor/tf.min.js"></script>
+  <script src="vendor/tf-tflite.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
